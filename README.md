@@ -19,8 +19,8 @@ An end-to-end Python signal-processing, spectral-fitting, and statistical analys
 | *Separating star-forming, composite, and AGN/shock-dominated ionization regimes.* | *Distinguishing thermal shock excitation from UV fluorescence using ro-vibrational H2 line ratios.* |
 
 ### 3. Statistical Distribution Testing (KS Analysis)
-![Kolmogorov-Smirnov Plot](results/KS_Plot.png)
-*Two-sample Kolmogorov–Smirnov (KS) hypothesis testing the star-formation efficiency across post-starburst sub-populations.*
+![Kennicutt-Schmidt Plot](results/KS_Plot.png)
+*Two-sample Kennicutt-Schmidt (KS) plot testing the star-formation efficiency across post-starburst sub-populations.*
 
 ---
 
