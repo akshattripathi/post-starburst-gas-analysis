@@ -32,7 +32,7 @@ An end-to-end Python signal-processing, spectral-fitting, and statistical analys
   * Optical BPT emission-line ratio diagnostics (`line_check_BPT.py`).
   * Ro-vibrational $\text{H}_2$ temperature and excitation modeling (`h2_diagnostics/`, `shock_models/`).
   * Aperture-effect corrections and warm-vs.-cold gas timescale comparisons (`aperture_effects/`, `warm_h2_CO_time.py`).
-* **Non-Parametric Statistical Testing (`code/KS_analysis/`):** Cumulative distribution comparisons and $p$-value estimation across galaxy evolutionary stages.
+* **KS Diagram (`code/KS_analysis/`):** Star-formation efficiency comparison across galaxy evolutionary stages.
 
 ---
 
