@@ -1,0 +1,44 @@
+Comparison Sample:
+Bedregal+09 (https://arxiv.org/pdf/0904.3324.pdf) has 6 regions and region A corresponds to the nuclear peak in the K band continuum. Interested in integrated spectra, asked Luis for integrated measurements (Bedregal left Astronomy)-- removing this galaxy for now. 
+
+Emonts+14 (https://arxiv.org/pdf/1409.4468.pdf) has 3 regions that in the broad component of H2 shows 3 regions. The narrow component is more continuously distributed. It seems as if U et al. 2019 uses the values of the borad component from region A for the h2 ratio diagnostic diagram. I'll use the same! -- Asking the first author for integrated measurements!
+
+Not use these two because we do not have integrated measurements. 
+
+Draine & Woods 90 (https://articles.adsabs.harvard.edu/pdf/1990ApJ...363..464D) has only values for different apertures. Use the 5" when all available, otherwise, use the one that's available. Does not report ~9" aperture measurements so using 5" instead and 3.5" when 5" is not available. NGC 6240 is also in the process of merging right now, but the nuclei are pretty close (clear from optical images) -- can you get comparable aperture to what we have w/ FIRE? YES! Check the redshift and compare the spatial scale to OSIRIS. One of the closest ones, but yes!
+
+Double check if the ones w/ 35 mas and 50 mas are different in some way. Why picked one vs. the other? 
+
+Vaisanen+17 (https://arxiv.org/pdf/1701.00890.pdf) has about 7 regions' measurements for the emission line of its source, but U et al. 2019 report only 4. Yes, use the integrated measurements? Check if covering the same portion of the galaxy.
+
+U et al. 2019
+Single systems:
+UGC 08058, IRAS F15250+3608, UGC 05101, VV 340a, IRAS F01364-1042, IRAS F20351+2521, NGC2623
+
+Galaxy				1–0 S(1)Flux	1–0 S(3)/1–0 S(1)	1–0 S(2)/1–0 S(1)	1–0 S(0)/1–0 S(1)	2–1 S(1)/1–0 S(1)
+UGC 08058 (35 mas) 		0.18±0.07 	0.92±0.03 		0.48±0.03		0.32±0.95		0.17±0.03
+IRAS F17207−0014 		0.48±0.01 	0.92:: 		0.48:: 		0.25±0.01 		0.18±0.01
+UGC 08696 			1.01±0.01 	1.04±0.01 		0.38±0.01 		0.27±0.01 		0.16±0.01
+IRAS F22941−1808 		0.17±0.91 	0.75±0.08 		0.31±0.22		--			-- 
+IRAS F15250+3608 (50 mas)	0.10::		0.85±0.03 		0.35±0.02 		--			--
+UGC 05101 			0.52±0.01 	1.18±0.04 		0.39±0.02 		0.36±0.01 		0.22±0.01
+VV 340a 			0.12:: 	0.92±0.01 		0.48±0.01 		0.26±0.03 		0.17±0.02
+IRAS F01364−1042 		0.69±0.05 	0.79±0.02 		0.37±0.02 		0.27±0.05 		0.19±0.02
+IRAS F01364−1042 (35 mas)	0.31±0.02 	0.88±0.03 		0.43±0.03 		0.32±0.10 		0.21±0.44
+UGC 08387 			0.30:: 	0.92±0.02 		0.44±0.01 		0.32±0.06 		0.23±0.04
+CGCG 436−030 (35 mas) 		0.40±0.03 	0.71±0.06 		0.33±0.22 		0.44±0.13 		0.35±0.04
+NGC 6670E (35 mas) 		-- 		0.83±0.02 		0.39±0.01 		0.35±0.01 		0.30±0.01
+IRAS F06076−2139N (35 mas) 	0.07:: 	0.98±0.02 		0.34±0.01 		0.29±0.01 		0.22±0.02
+IRAS F18090+0130E 		-- 		1.00±0.05 		0.38±0.02 		0.31±0.21 		0.17±0.30
+IRAS F18090+0130W 		-- 		0.96±0.05 		0.28±0.04 		0.24±0.06 		0.18±0.05
+III Zw 035 			1.42±0.02 	0.90±0.02 		0.35±0.02 		0.24±0.01 		0.17±0.01
+III Zw 035 (35 mas) 		0.14:: 	0.74±0.01 		0.32±0.01 		0.22±0.01 		0.14±0.01
+IRAS F20351+2521 		0.29±0.01 	0.76±0.03 		0.38±0.03 		0.26±0.02 		0.27±0.02
+NGC 2623 			1.22±0.01 	0.90±0.01 		0.33±0.01 		0.24±0.01 		0.15±0.01
+NGC 7469N (35 mas) 		0.02:: 	0.92±0.04 		0.49±0.03 		0.27±0.02 		0.55±0.04
+NGC 6090 			0.10±0.01 	0.90±0.07 		0.36±0.04 		0.51±0.05 		0.30±0.05
+NGC 7674W (35 mas) 		0.17:: 	1.23±0.14 		0.37±0.04 		0.25±0.02 		0.22±0.11
+IRAS F03359+1523 		0.14±0.08 	0.69±0.34 		0.39±0.09 		0.43±0.04 		0.36±0.03
+IRAS F03359+1523 (35scale) 	0.06:: 	0.56±0.03 		0.36±0.03 		0.40±0.02 		0.31±0.02
+MCG +08−11−002 		0.26±0.30 	0.87±0.02 		0.44±0.01 		0.29±0.01 		0.21±0.01
+MCG +08−11−002 (35scale) 	0.09±0.20 	0.94±0.15 		0.34±0.01 		0.26±0.01 		0.22±0.01

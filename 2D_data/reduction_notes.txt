@@ -1,0 +1,90 @@
+H03:
+Files present in the Raw folder:
+fire_1001.fits to fire_1020.fits
+fire_1062.fits to fire_1073.fits excluding fire_1067.fits ("Issues w/ SH guider
+and primary mirror")
+
+Trace Orders: fire_1001.fits to fire_1007.fits, excluding fire_1005.fits
+
+Flat Fields: fire_1069.fits (Pix Flat (H03 Position))
+Illum Flat: fire_1083.fits to fire_1086.fits (Twilight Flat at the end of the night)
+Slit Tilt: fire_1064.fits (H03 (sky))
+
+Assigned ObjID 2 to fire_1062, fire_1063, fire_1065, fire_1066 (all H03 either pointed at A or B)
+All others' ObjID=-1
+fire_1013 to fire_1020 type=FLAT
+
+fire_1072:fire_1073 -- tellurics for A and B positions, none for sky positions
+fire_1068 as the ARC for all science and sky positions
+fire_1071 as the ARC for the two tellurics (fire_1072 and fire_1073)
+
+H08:
+Files present in the Raw folder:
+fire_2001.fits to fire_2018.fits
+fire_2028.fits to fire_2041.fits
+
+Trace Orders: fire_2001.fits to fire_2005.fits (Internal QL)
+
+Flat Fields: fire_2037.fits (Pix Flat (H08 Position))
+Illum Flat: fire_2016.fits & fire_2017.fits (Twilight Flat at the beginning of the night)
+Slit Tilt: fire_2035.fits (H08 (sky))
+
+Assigned ObjID 1 to fire_2028, fire_2029, fire_2033, fire_2034 (all H08 either pointed at A or B)
+All others' ObjID=-1
+fire_2040 and fire_2041 -- tellurics for A and B positions, AND sky positions (assigned automatically, not able to remove the assignment)
+
+fire_2040:fire_2041 -- tellurics for fire_2028 to fire_2030 and fire_2033 to fire_2035
+fire_2031 as the ARC for fire_2028 to fire_2030
+fire_2036 as the ARC for fire_2033 to fire_2035
+fire_2039 as the ARC for fire_2040 and fire_2041
+
+S05:
+Files present in the Raw folder:
+fire_1001.fits to fire_1032.fits
+
+Trace Orders: fire_1001.fits to fire_1004.fits, fire_1006.fits and fire_1007.fits
+
+Flat Fields: fire_1028.fits (Pix Flat (S05 Position))
+Illum Flats: fire_1013.fits to fire_1015.fits and fire_1017.fits to fire_1019.fits (Twilight Flat at the beginning of the night)
+Slit Tilt: fire_1023.fits (S05 (sky))
+
+Assigned ObjID 2 to fire_1021, fire_1022, fire_1024.fits, fire_1025.fits (all S05 either pointed at A or B)
+All others' ObjID=-1
+As in the previous cas, tellurics assigned automatically for sky positions, not able to remove
+
+fire_1031:fire_1032 -- tellurics for fire_1021 to fire_1022 and fire_1024 to fire_1025 (others assigned automatically, not able to remove)
+
+fire_1027-- Arc for fire_1021 to fire_1026
+fire_1030-- Arc for fire_1031 to fire_1032
+
+S14:
+Files present in the Raw folder:
+fire_1002.fits to fire_1026.fits
+fire_1062.fits to fire_1073.fits
+
+Trace Orders: fire_1002.fits to fire_012.fits (except fire_1007.fits, ~16k counts at peak)
+
+Flat Fields: fire_1069.fits (Pix Flat (S14 position))
+Illum Flats: fire_1023.fits to fire_1026.fits (Twilight Flats at the beginning of the night)
+Slit Tilt: fire_1064.fits (S14 (sky))
+
+fire_1072:fire_1073 -- tellurics fire_1062.fits, fire_1063.fits, fire_1065.fits and fire_1066.fits
+
+fire_1068.fits -- Arc for fire_1062 to fire_1067
+fire_1071.fits -- Arc for fire_1072 to fire_1073
+
+S15:
+Files present in the Raw folder:
+fire_1002.fits to fire_1026.fits
+fire_1074.fits to fire_1087.fits
+
+Trace Orders: fire_1002.fits to fire_012.fits (except fire_1007.fits, ~16k counts at peak)
+
+Flat Fields: fire_1081.fits (Pix Flat (S15 position))
+Illum Flats: fire_1023.fits to fire_1026.fits (Twilight flats at the beginning of the night)
+Slit Tilt: fire_1076.fits (S15 (sky)
+
+fire_1084.fits:fire_1087.fits -- tellurics for fire_1074.fits to fire_1079.fits
+
+fire_1080.fits -- Arc for fire_1074 to fire_1079
+fire_1083.fits -- Arc for fire_1084 to fire_1087

@@ -1,0 +1,23 @@
+# Only galaxies with at least one of the Hydrogen lines that are detected is mentioned
+# Excluding H07, S14 and S15 as they have a negative value of Halpha/Hbeta
+# Emission lines with '-' after the name are detected above SNR=5
+H03:		Br_delta-, Pa_alpha-
+H08:		Pa_alpha-, Pa_gamma
+H11:		Pa_alpha-, Pa_delta
+H17:		Pa_alpha-, Pa_beta
+S02:		Br_delta-, Pa_delta
+R02:		Br_gamma-, Pa_beta-
+R05:		Pa_alpha-, Pa_beta-
+R07:		Pa_alpha-, Pa_beta-
+spog116424:	Br_delta, Pa_alpha-
+spog126938:	Br_gamma, Pa_alpha-
+spog13479:	Br_delta, Pa_alpha-
+spog140750:	Br_delta-, Pa_alpha-
+spog17423:	Br_gamma, Pa_alpha-
+spog27090:	Br_gamma, Pa_alpha-
+spog31389:	Br_delta-, Pa_alpha-
+spog3216:	Pa_alpha-, Br_delta
+spog32775:	Br_delta, Pa_alpha-
+spog3338:	Br_gamma, Pa_alpha-
+spog53375:	Pa_alpha-, Pa_gamma
+spog62524:	Pa_alpha-, Pa_delta

@@ -1,0 +1,3 @@
+# Fluxes below are in different units [e.g., 10^(-16) erg s^-1 cm^-2], but not included since we take the ratio 
+gal,S_1_2_1,S_1_1_0,S_2_1_0,S_0_1_0,S_3_1_0,ref
+NGC6240,2.23,12.5,5.084,3.1,10.664,DraineWoods90

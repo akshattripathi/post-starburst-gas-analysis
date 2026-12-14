@@ -1,0 +1,8 @@
+# Galaxies with more than two emission line detections, showing emission lines
+# that are detected and are the farthest apart in wavelength
+R02:		Br_gamma, Pa_delta
+R05:		Br_gamma, Pa_delta
+R07:		Pa_alpha, Pa_delta
+spog140750:	Br_gamma, Pa_delta
+spog31389:	Br_delta, Pa_beta
+

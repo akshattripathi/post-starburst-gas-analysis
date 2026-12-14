@@ -1,0 +1,55 @@
+Emission lines:
+H2: 21218
+Br_gamma: 21654
+
+FeII: 12570
+Pa_beta: 12818
+
+Parent diagram:
+- https://arxiv.org/pdf/2103.08736.pdf
+- https://arxiv.org/pdf/1409.0905.pdf
+
+Star-forming galaxies:
+- Added NGC 1614, 3310, and 7714; NGC 34 has an ambiguous classification (Riffel et al. 2006 (https://arxiv.org/pdf/astro-ph/0605463.pdf))
+- Skipping NGC0221, NGC 1232, NGC 2950, NGC 1479, NGC 4461 as they are normal galaxies, but including others (Martins et al. 2013 from https://arxiv.org/pdf/1302.3853.pdf). The paper takes measurements of the nuclear region and the non-nuclear regions separately; will make this distinction when adding these observations in the NIR diagnostic plot
+For Larkin et al. 1998 and Dale et al. 2004-- the values given in the papers don't seem to match the values in the figure of Smith et al. 2014. Emailed her for clarification
+
+Star-forming galaxies:
+- Larkin et al. 1998; Dale et al. 2004; Rodriguez-Ardila et al. 2005; Riffel et al. 2013a;
+BCDGs:
+- Izotov & Thuan 2011
+
+Papers in incognito mode:
+- https://arxiv.org/pdf/1810.03858.pdf
+- https://arxiv.org/pdf/1412.2069.pdf
+
+Objects in the NIR diagnostic diagram taken from:
+1. https://arxiv.org/pdf/1409.0905.pdf (2014)
+    - Type 2 AGN: Riffel et al. (2006), Veilleux et al. 1997
+    - Starburst and HII: Dale et al. 2004, Larkin et al. 1998, Martins et al. 2013
+
+2. https://arxiv.org/pdf/1301.0491.pdf (2013)
+    - AGNs: Rodriguez-Ardila et al. 2004, 2005
+    - SFGs: Dale et al. 2004, Larkin et al. 1998
+    - LINER, SNRs: Larkin et al. 1998
+    - BCGs: Izotov & Thuan 2011
+
+3. https://arxiv.org/pdf/2107.09731.pdf and https://arxiv.org/pdf/2103.08736.pdf
+    - Seyfert galaxies (Sy1 and 2): Rodriguez-Ardila et al. 2004, 2005, Riffel et al. 2006, Riffel et al. 2013, Reunanen et al. 2012, Knop et al. 2001, RIffel et al. 2021
+    - BAT AGN: Lamperti et al. 2017
+    - SFGs: Rodriguez-Ardila et al. 2005, Riffel et al. 2013, Dale et al. 2004, Larkin et al. 1998
+    - LINER: Larkin et al. 1998, RIffel et al. 2013
+    - SNRs: Larkin et al. 1998
+    - BCDs: Izotov & Thuan 2011
+
+Type 2 AGN: Riffel et al. 2006, Veilleux et al. 1997
+Starburst/HII regions/SNRs: Dale et al. 2004, Larkin et al. 1998, Martins et al. 2013, Rodriguez-Ardila et al. 2005, Riffel et al. 2013
+AGNs: Rodriguez-Ardila et al. 2004, 2005, Riffel et al. 2006, Riffel et al. 2013, Reunanen et al. 2012, Knop et al. 2001, Riffel et al. 2021
+BAT AGN: Lamperti et al. 2017
+LINERs: Larkin et al. 1998, Riffel et al. 2013
+BCGs:  Izotov & Thuan 2011
+
+
+
+
+

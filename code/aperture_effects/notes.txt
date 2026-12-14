@@ -1,0 +1,55 @@
+---------------------------------------------------------------------------------
+6"x1" slit model:
+---------------------------------------------------------------------------------
+fatv files’ coordinates (at least for S15) seem quite off
+All of the slit images for H03, H08, S05, S14 and S15 are 6"X1".
+
+Assuming that the directions in the fatv files are correct (i.e., the coordinates are only offset, but move in the correct direction when RA/Dec is changed):
+
+For S15: Higher declination moves the coordinate along the direction of the length ("to the right") of the slit and increasing the RA moves the position along the direction of the width ("up") of the slit. This means that to find the bottom left corner of the slit, I would need to subtract 3" from Dec of the center of the galaxy and subtract 0.5" from the RA of the center of the galaxy.
+
+For S14: Same as above, but higher declination here means more positive since the value of the declination for the galaxy is negative. 
+
+For H03: In this case, the PA of the galaxy is not 0 deg. Hence, do a qualitative analysis of where the increasing RA is in the fatv file and then seeing if after plotting it in matplotlib, the rectangular slit is rotated from the increasing RA in the same amount as it is in the fatv file.
+
+For H08: Same thing as H03
+
+For S05: Same as S14/S15
+
+Plot increasing RA and Dec directions in matplotlib and checking to make sure that the angle rotated from the x-axis to the position of the slit matches with what's given in the fatv files in DS9. 
+
+Setting a threshold to the flux (usually ~10% of the maximum) and removing everything that falls below it to not take spurious emission into consideration.
+---------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------
+A & B slit model:
+---------------------------------------------------------------------------------
+The slit positions (both RA and Dec) are not consistent between files. If I try to plot the slit position from the A position in the fatv file of the B position, it's way off. 
+
+In one of the log files, it's written: "2” diff between A and B" (FIRE_log_20190915_16.pdf)
+---------------------------------------------------------------------------------
+
+"""
+For SDSS, we can do the same test with the 3" fiber, good idea. SDSS has its own estimate for the aperture correction, but this is based on the optical flux and color, so we should do a CO_based one. For the (one?) case with MaNGA, we can use the MaNGA cube to estimate the H alpha aperture correction
+"""
+
+
+- check the slit size for SPOGs and PCAs
+
+
+Creating moment maps for galaxies in Smercina et al. 2022. Velocity range used:
+0379: -300 km/s to 300 km/s
+0637: -300 km/s to 375 km/s
+2777: -450 km/s to 450 km/s
+0570: -600 km/s to 600 km/s
+0480: -300 km/s to +300 km/s
+
+2360: -300 km/s to 150 km/s
+
+
+Final procedure: 
+- Load the  CO 2-1 spectral cube file for S15, S14, H03, S05 and H08.
+- Sum the data over a delta_V given above (derived by eyeballing the velocity width of emission line profiles in Smercina et al. 2022). In case of S15, the source was not intially visible and had to increase the range of velocity that was used to sum the image over to make the source pop out.
+- Obtain the source flux inside a small circle encircling the emission from the source and the background flux within an annular region (between the small circle and the large circle) outside of the source emission.
+- Fit a Gaussian to the distribution of annular flux and obtain the mean and the std dev. Set the flux threshold to be mean+3sigma and remove all flux below that value to obtain the final moment map.
+- Estimate the flux within a 8"x1" slit and the flux within a 4"x1" slit. The final total flux is the flux within the 4"x1" slit + 1/2 of the flux in the "wings" (the 2"x1" ends of the 8"x1" slit). Take the inverse of the ratio between the flux calculated above and the total CO flux (also ensured that all of CO falls within a 22" radius that was used to obtain the cold moelcular gas mass) to get the factor by which to multiply the warm gas mass to get the final aperture correction. 

@@ -1,0 +1,29 @@
+# Galaxies not mentioned only have upper limits;
+# Galaxies are mentioned with the emission line that's detected with SNR>=3
+H03:		Pa_alpha, Br_delta
+H07:		Pa_gamma
+H08:		Pa_alpha
+H11:		Pa_alpha
+H17:		Pa_alpha
+S02:		Br_delta
+S08:		Pa_delta
+S14:		Pa_alpha
+S15:		Br_gamma
+R02:		Pa_delta, Pa_gamma, Pa_beta, Pa_alpha, Br_delta, Br_gamma
+R05:		Pa_delta, Pa_gamma, Pa_beta, Pa_alpha, Br_delta, Br_gamma
+R07:		Pa_delta, Pa_gamma, Pa_beta, Pa_alpha
+spog116424:	Pa_alpha
+spog126938:	Pa_alpha, Br_gamma
+spog13479:	Pa_alpha
+spog140750:	Pa_delta, Pa_gamma, Pa_alpha, Br_delta, Br_gamma
+spog150201:	Pa_gamma
+spog16618:	Pa_alpha
+spog17423:	Pa_alpha
+spog21781:	Br_gamma
+spog27090:	Pa_gamma, Pa_alpha
+spopg31389:	Pa_beta, Pa_alpha, Br_delta
+spog3216:	Pa_alpha
+spog32775:	Pa_gamma, Pa_alpha
+spog3338:	Pa_alpha
+spog53375:	Pa_alpha
+spog62524:	Pa_alpha

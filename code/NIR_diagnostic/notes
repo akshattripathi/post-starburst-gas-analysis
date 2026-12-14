@@ -1,0 +1,108 @@
+NIR Diagnostic Daigram Notes:
+H2 can be excited by i) fluorescence through absorption of soft-UV photons in the Lyman and Werner  bands, existing both in SF regions and AGN; ii) shocks, e.g, interaction of a radio jet with the ISM or from SN explosions, iii) X-ray illumination by a central AGN or iv) UV radiation in dense clouds
+UV fluorescence is usually regarded as a non-thermal process, while shocks and X-ray/UV heating are thermal
+
+Thermal and non-thermal processes produce distinct relative intensities between emission lines of H2
+
+[Fe II] near-IR emission lines are produced in partially ionised gas phase and the ratio [Fe II]/Pa_beta is controlled by the ratio between the volumes of partially to full ionized gas. The partially ionized zones in the central regions of galaxies originate from X-ray emission in AGN or shocks due to interaction of radio jets and gas outflows w/ the ambient clouds. 
+
+For example, the ratio of the [Fe ii] λ1.643 μm line to Brγ is 0.06 in the Orion nebula, while it is more than 30 in Galactic SN remnants (Moorwood & Oliva 1988; Oliva et al. 1990)
+
+
+Comparison Sample Notes:
+SFGs/BCGs/HII regions
+1) Riffel et al. 2006
+Objects used: NGC1614 (SB), NGC3310(SB), NGC7714(HII)
+The paper tried to study well-known studied sources in the optical/UV and X-ray to establish correlations between the NIR emission and that in other wavelength intervals. 
+
+NGC 34: LIRG w/ strong megamaser emission suggesting both strong thermal emission by dust and starburst. Ambiguous classification based on various works, however, Riffel finds that the continuum is dominated by absorption features of stellar origin, very prominent in the H-band, Pabeta and higher order Paschen lines. K-band dominated by CO bandheads and H2 emission lines. Weak [SIII] emission, in contrast to what is observed in other Sy2 spectra. Lack of high-ionization lines.
+NGC 1614: Deep CO stellar absorption, tracing a starburst nucleus of ~45 pc, surrounded by ~600 pc diameter ring of supergiant HII regions. Continuum dominated by stellar absorption features w/ strong CO bandheads in K and numerous CO absorptions in H. 
+NGC 3310: One of the bluest spirals in the de Vaucouleurs 1991 catalog, FIR luminosity comparable to the prototypical starburst M82.
+ngc 7714: Central region site of active SF at ~1 Msun/year for 10^8 years. HII region-like spectrum in Spitzer w/ strong PAH emission features. Little Silicate absorption and a temperature of the hottest dust component of 340 K.
+
+2) Dale et al. 2004
+Targets from the ISO Key Project on the ISM of Normal Galaxies. The project collected IR data for 69 SF galaxies. It excluded objects that had f_nu(25 um)/f_nu(60 um) > 0.18 as many are dominated by Seyfert nucleus (de Grijp et al. 1985, used galaxies' MIR spectra to find Seyferts; galaxies w/ spectral indices between 25 and 60 um of -1.25 and -0.5). (At the time, these galaxies had a NED classification that was not a Seyfert/AGN). Subset from the Key Project for Dale et al. was selected to have high 7 um surface brightness, span a range of properties like metallicity, IR-to-blue ratio, MIR color, morphology and multiple objects could be observed with single pointing. Other studies have found strong stellar abosorption features, ongoing SFRs, optical spectrum of a representative HII region shows strong nebular emission lines, high [OIII] 88 um ratio to [CII], [OI] and FIR.
+
+3) Martins et al. 2013
+Used category (2) of Ho et al. 1997, ApJS 112,315 to find HII or starburst nuclei regions to observe-- uses just the BPT diagrams for classification, giving [OI] first preference, [SII] next and [NII] last (reasons given in the paper and also in my notes for the FIRE paper). [O i]λ6300/Hα < 0.08, [N ii]λ6584/Hα < 0.06 and [S ii]λλ6716,6731/Hα < 0.04. Martins et al. 2013 found "no correlation between the optical and the NIR indices. This is probably due to the differences in aperture between these two sets of data. That result is further supported by the absence or weakness of emission lines in the NIR for a subsample of galaxies, while in the optical the emission lines are strong and clear, which means that the ionization source in many of these galaxies is not nuclear, but circumnuclear or located in hotspots outside the nucleus. "
+
+4) Riffel et al. 2013a
+NGC1222 from Pereira-Santaella et al. 2010 (https://arxiv.org/pdf/1010.5129.pdf): (Look at paragraph 1 of section 4.1 for more on the difference between [Ne V] and [O IV] as AGN indicators.)
+No detection of [Ne V] 14.32um or 24.32um; some other starbursts/HII regions did have the line detected, but the authors classified those still as HII since the AGN may be extremely obscured and the lines are also detected in SNR, PN and WR stars. 
+"""However, the [O IV]25.89 μm line is detected in more than 50% of the H ii galaxies in our sample. In 90% of these galaxies, the sensitivity of the [Ne V]24.32 μm measurement (or upper limits) is inadequate to probe whether the [O IV] emission is associated with a hidden AGN""" (NGC1222 has an [O IV] detection, but has an [Ne V] upper limit)
+"""In short, we find that the [O IV]25.89 μm luminosity is well correlated with the intrinsic AGN luminosity (i.e., [Ne V] luminosity) for Seyfert galaxies and quasars with L[O IV] > 1039 erg s−1 to, at least, L[O IV] ∼ 10^43 erg s−1. For lower luminosities the fraction of the [O IV]25.89 μm emission produced by star formation may be considerable. Thus the [O IV]25.89 μm may not be an accurate tracer of the AGN luminosity for galaxies with L[O IV] < 10^39 erg s−1(Goulding & Alexander 2009).""" But L_OIV = 10^40 erg/s for NGC 1222. Galaxies with excess [Ne III] 15.56um relative of [Ne V] 14.32um is attributed to star-formation (NGC 1222 does show this excess). Ionization potential of [Ne II] 12.81 um is 21eV and thus, is mainly produced in HII regions. 
+
+NGC1797 from Balzano 1983 (https://articles.adsabs.harvard.edu/pdf/1983ApJ...268..602B): Markarian's survey (a comprehensive database of blue galaxies) of galaxies w/ unusually strong UV continua. Those noted anywhere in the available literature as having bright stellar or semi-stellar nuclei and/or showing emission-line spectra confined to the nucleus were chosen for the sample. Excluded all Seyferts by using the list from Keel 1980, private conversation with  J. Huchra and any new Seyfert lists. 1) FWHM of forbidden emission features are less than 250 km/s, 2) the line intensity ratio [O III]/Hbeta < 3 and 3) The IR J-K color is generally < 1.1 (no IR color excess). Typically spiral galaxy w/ a bright, blue nucleus that emits a strong narrow emission-line spectrum similar to low-ionization HII region spectra. 
+
+NGC7678 from Goncalves et al. 1997b: (https://arxiv.org/pdf/astro-ph/9705034.pdf): HII region w/ [NII]lambda6584/Halpha = 0.52, [OIII]lambda5007/Hbeta = 0.25 and linewidth < 260 km/s FWHM. 
+
+5) Izotov & Thuan 2011
+BCD (Blue Compact Dwarf) galaxies are the least chemically evolved SF galaxies known in the universe. Hydrogen line emission is more concentrated to the center of the star-forming region than the [SIII] emission. "the main conclusion that H II region models including only stellar photoionization as an ionizing source can account for most of the observed line fluxes, both in the optical and NIR ranges" For best agreement, we found the number of ionizing photons from fast shocks to be respectively 2.5%, 4% and 13% the number of ionizing stellar photons for Mrk 71, Mrk 930 and SBS 0335–052E-- to account for He emission lines. For example, the ratio of the [Fe ii] λ1.643 μm line to Brγ is 0.06 in the Orion nebula, while it is more than 30 in Galactic SN remnants (Moorwood & Oliva 1988; Oliva et al. 1990)
+
+*******************************
+Potentially More LINERs: https://arxiv.org/pdf/1503.01836.pdf-- emailed the 2nd author. Response:
+
+We didn't carry out flux measurements on the sample described in Mason et al. (2015). That was our initial intention but at the end we got involved in other projects so that part never went ahead.
+
+I believe that the whole set of measurements would take some time (scale of months, probably). This is because before the fluxes can be measured, the stellar continuum needs to be subtracted, as it strongly contaminates the emission lines. 
+*******************************
+
+AGN
+1) Riffel et al. 2006 (AGN)
+47 AGN were classified as Sy1, Sy2 and QSO by various previous optical studies. To avoid the effects of strong blending by the broad components of permitted lines that could dilute weak lines, emphasis was given to Sy1 galaxies. These were selected based on their behavior in UV and/or soft X-ray bands (Boller et al. 1996, X-ray detection present in all of these objects, UV and X-ray spectral distribution different for NLS1 compared to normal Sy1s). Increased the sample w/ Sy1 & Sy2 (from Huchra & Burg, 1992, classified based on the presence of emission lines indicative of nonthermal activity; visual inspection, objects detected above 0.3mJy at 6 cm) and QSOs from the Palomar Bright quasar survey (Schmidt & Green 1983; BQS is a subset of Palomar-Green Survey of stellar objects with UV excess. Selected using Morphological criterion: object should have a dominant starlike appearance on blue prints of the Schmidt Sky Atlas, most of the light originated from ~2" diameter and spectroscopic criterion: show broad emission lines w/ substantial redshift)
+
+2) Veilleux et al. 1997
+Objects used from this paper: Mrk 266SW, Mrk 463E, Mrk 477, NGC 2992, NGC 4388, NGC 5728, Mrk 348, Mrk 533, Mrk 573, Mrk 1066, Mrk 1073, Mrk 1210, NGC 1068, NGC 2110
+
+Mrk 463E and NGC 2992 have broad infrared H recombination lines (confirmed) Broad-line emission may also be present in Pa_beta of Mrk 348, Mrk 1210, NGC 2110, NGC 5728 and in the Br_gamma profile of Mrk 348, Mrk 477, Mrk 1210 and NGC 2110. This is interpreted as evidence for obscured high-density BLRs based on the absence of broad wings in [Fe II] and H2 2.122 line or the lack of observational evidence for powerful high-velocity outflows. At least 8 objects have broad Balmer lines in plarized light (Mrk 3, Mrk 348, Mrk 463E, Mrk 477, Mrk 533, Mrk 1210, NGC 1068 and NGC 7212), while Mrk 266SW and Mrk 573 are considered potential candidates. NGC 2992 and NGC 2110's extinction were estimated using visual extinction for NGC 2992 and X-ray in 2110-- using these, the dereddended BL luminosities of the obscured BLR with those of normal Seyfert 1 were compared. The values came out to be similar to broad line Hbeta luminosities of normal Seyfert 1s. The ratio of the hard X-ray flux to the dereddened broad Halpha flux in NGC 2110 and NGC 2992 are typical of unreddened Sy1 galaxies => some Sy2's are simply Sy 1 from an angle at which their central regions are obscured from our view by the optically thick material. In NGC 1068, 2992, 5506, and 1068, the observed X-rays are almost certainly not seen through the torus, but represents a scattered component. If that is the case, Av(X-ray) is not a good enough measure of the extinction towards the nucleus and only Av(IR) should be considered. Colina 1993 showed that the starburst scenario has difficulties explaining [Fe II]1.64um/Br_gamma larger than 1.4 or [Fe II]1.257um/Pa_beta. 
+
+
+LINERs-- have unusually strong forbidden transitions from low ionization states such as [OII](l3727), [NII](l6583) and [SII](l6717,6731) relative to lines from higher ionization states. These galaxies also have much less total energy in the spectral lines compared to Seyferts and other AGN. "An intriguing possible variation on the photoionization models recently proposed byEracleous, Livio & Binette (1995), is that LINERs have a compact object (probably a blackhole) in the nucleus which periodically disrupts a star during a close orbital approach. Asthe stellar material accretes onto the central source, high energy photons are produced anda Seyfert-like broad line region appears. As the material is consumed, the ionizing fluxdrops and the high ionization states weaken quickly. Low ionization lines, however, remainstrong for much longer since the decay time is longer and the light crossing time in thisregion is much larger than that of the broad line region. This “Duty Cycle Hypothesis” wasmotivated by the observation that about 20% of LINERs had detectable 2300˚A emissionwith HST (Maoz et al. 1995). These UV bright galaxies, have no other obvious differencefrom the UV dark LINERs. U"
+1) Larkin et al. 1998
+Samples selected from Heckman (1980), Keel (1983) and Ho et al. (1993)
+Heckman (1980, https://articles.adsabs.harvard.edu/pdf/1980A%26A....87..152H):
+Spectra dominated by [OII], [OI], [NII] and [SII] and lines such as [OIII], [NeIII] and HeII are weak. Unlike HII regions, the forbidden lines are moderately strong relative to the permitted recombination lines. Figure 1 plots log([OII]/][OIII]) vs. log ([OI]/[OIII]) and LINERs are well separated from Seyferts, showing the dominance of low ionization species in LINERs. 
+Don't seem to use this as a factor for selection but LINERs tend to have Halpha luminosities compared to HII regions, much higher than what is typically seen in Seyferts. Also, emission line widths are comparable to those in the NLR in Seyfert galaxies.
+Keel (1983, https://articles.adsabs.harvard.edu/pdf/1983ApJS...52..229K):
+Survey sample consisted of all galaxies in the Second Reference Catalog. Excluded galaxies that were too edge-on to have a visible nucleus, one galaxy with no discernible nucleus and Seyfert galaxies knwon at the start of the survey. Each galaxy was observed long enough to classify the emission (as an HII or low-ionization region) and measure Halpha and [NII] lines. Spectra classified based on the relative strength of Halpha, [NII] and [SII]. For LINERs, the [NII] luminosity shows a rapid rise with L_*, while HII regions lie at the higher emission luminosity for a given L_*. 
+Ho et al. (1993, https://articles.adsabs.harvard.edu/pdf/1993ApJ...417...63H):
+Based on optical emission lines (H80's definition: [OII]>~[OIII], [OI]>~(1/3)[OIII])
+
+2) Riffel et al. 2013a
+NGC 660, NGC 1055 were classified using 2,3 and 4
+NGC 1204 was classified using 6
+NGC 1266, NGC7591 was classified using 7
+UGC 12150 was classified using 9
+NGC 7465 was classified using 10
+
+2: Ho et al. (1997b); 3: Ho et al. (1997a); 4: Filho et al. (2004); 6: Sturm et al. (2006); 7: Pareira-Santaella et al. (2010); 9: Veilleux et al. (1995); 10: Ferruit et al. (2000);
+
+Ho et al. 1997b:
+- Could not find the two objects that are supposed to be there...
+Ho et al. 1997a:
+- Only has NGC 660. Unclear how it was classified, though.
+Filho et al. 2004:
+- NGC 660 is optically radio-quiet. NGC 660 does have a high Halpha luminosity. Show hard X-ray Chandra detection. No obvious X-ray source, hard or soft found in NGC 1055. 
+Sturm et al. 2006:
+- Divide their samples into IR-faint and IR-luminous LINERs, but don't seem to classify LINERs themselves. 
+Pareira-Santaella et al. 2010:
+- Don't seem to include a classification.
+Veilleux et al. 1995:
+- "The emission-line spectra of many AGNs were found to be of relatively low ionization level and were therefore classified as LINER", "A distinction was made among AGNs between the objects of high ( [ O Hi ] X5007 / > 3 ) and low ( [ O m ] X5007 / Hß < 3 ) excitation. The first group represents the “classic” Seyfert 2 galaxies while galaxies in the second group were called LINERs although a few of them do not satisfy the original LINER cri- teria of H80. We adopted this definition of LINERs because measurements of [O il] X3727 were often not available."
+Ferruit et al. 2000:
+- Seems to be the optical line ratios
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

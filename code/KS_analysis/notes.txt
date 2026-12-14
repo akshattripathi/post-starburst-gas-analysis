@@ -1,0 +1,32 @@
+Here’s a notebook that uses the formatted data tables:
+plot_sfr_dense.ipynb
+spogtable.txt
+gaosolomon.txt
+sb_data_hcn.csv
+dlR_K_2019_data.txt
+alatalo2016b_tab3.txt
+K_dlR_2020_data.txt
+empire_combined.csv
+etg_data.csv
+PSB_gas_table.csv
+
+That notebook is mainly concerned with the dense gas, but all the CO stuff is there, including e.g. matching the alpha_co values and units. The end is a kludged-together cross match of the molecular gas density data and dense gas data, which you likely don’t need
+psb_hs_sfrs.txt
+ea_herschel.fit
+ea_results.fits
+
+For the PSBs, this likely has what you are looking for, to make new SFR surface densities for the new SFRs:
+ks_plot.py
+
+test_SFR.py
+First, I made a plot to make sure that the SFR values that I was deriving (using the O'Donnell model) were comparable to what French et al. 2015 got (to make sure that what I'm doing is correct). Also wanted to test and make sure that using a different IMF does not make a whole lot of difference so tested the SFR derived using the O'Donnell model w/ Reddy +23. 
+
+**Both have a mean difference of <~0.08, but it's probably best to make sure that we are consistent in our use of IMFs and use the same one for all quantities that depend on it.**
+
+KS.ipynb
+This has both-- the optical and the NIR KS plots-- their SFRs are corrected for dust extinction using the Balmer decrement and are both aperture corrected. The near-infrared SFRs are calculated using Reddy+23 and hence, use the Chabrier+03 IMF. This notebook also has a comparison of the Halpha and Pa-alpha SFRs that is aperture and dust corrected using the Balmer decrement. 
+
+**Need to find a way to make sure that all the SFRs are calculated assuming the same IMF.**
+
+
+

@@ -1,0 +1,23 @@
+# Galaxies not mentioned only have upper limits;
+# Galaxies are mentioned with the emission line that's detected with the new SNR values
+# Excluding H07, S14 and S15 as they have a negative value of Halpha/Hbeta
+H03:		Pa_alpha, Br_delta
+H08:		Pa_alpha
+H11:		Pa_alpha
+H17:		Pa_alpha
+S02:		Br_delta
+R02:		Pa_delta, Pa_gamma, Pa_beta, Pa_alpha, Br_delta, Br_gamma
+R05:		Pa_delta, Pa_gamma, Pa_beta, Pa_alpha, Br_delta, Br_gamma
+R07:		Pa_delta, Pa_gamma, Pa_beta, Pa_alpha
+spog116424:	Pa_alpha
+spog126938:	Pa_alpha
+spog13479:	Pa_alpha
+spog140750:	Pa_delta, Pa_gamma, Pa_alpha, Br_delta, Br_gamma
+spog17423:	Pa_alpha
+spog27090:	Pa_alpha
+spog31389:	Pa_beta, Pa_alpha, Br_delta
+spog3216:	Pa_alpha
+spog32775:	Pa_alpha
+spog3338:	Pa_alpha
+spog53375:	Pa_alpha
+spog62524:	Pa_alpha

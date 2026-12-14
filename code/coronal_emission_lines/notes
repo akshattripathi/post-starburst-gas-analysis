@@ -1,0 +1,50 @@
+NIR CLs to measure (from https://arxiv.org/pdf/1109.0984.pdf): [S VIII] 0.9913um, [Fe XIII] 1.0747um, [S IX] 1.252um, [Si X] 1.4301um, [S XI] 1.9196um, [Si VI] 1.9630um, [Al IX] 2.0450um and [Ca VIII] 2.3213um; Also information in: https://arxiv.org/pdf/2103.08736.pdf
+
+Coronal emission may not be present in hard ionization AGN and the presence of certain coronal lines and the absence of others may say something about the luminosity of the AGN. Distance should also play a major role in the detection of CLs: these are relatively weak features and loose of contrast over the stellar continuum light in low-luminosity nearby AGNs hampers their detection. (see pages 8-9 of this paper https://arxiv.org/pdf/1109.0984.pdf, Paα/[S iii] 0.906 μm can be used as a metric for this effect) Coronal lines are those produced by high ionization species (w/ IP >~ 100 eV). In the near-IR, most common CLs are listed above. The high ionization gas in active galaxies can originate from photoionization due to the AGN ionising continuum, shocks due to interaction of a radio jet or outflow with the ambient gas. Photoionization seems to be the dominant process, but a contribution of shocks is necessary to reproduce the observed line intensities, especially at distances larger than ~100 pc from the nucleus. They usually trace highly ionized AGN-driven outflows, as indicated by their broader and blueshifted profiles, as compared to those from lower ionization gas.  
+
+"Further, CLs in the mid-infrared have been extensively used to probe for AGNs, and to subsequently analyze their physical environments, within dusty galaxies (e.g., Genzel et al. 1998, Sturm et al. 2002, Armus et al. 2004 Lutz et al. 2005, Weedman et al. 2006, Dasyra et al. 2008, Armus et al. 2022). In fact, several studies have shown that AGNs, even those missed by optical surveys (due to obscuration, for example), are uncovered by observations of infrared CLs (e.g., Satyapal et al. 2008, 2021; Sajina et al. 2022). Additionally, since CL emission from Type II supernovae is infrequent, weak, and short lived, CL infrared observations have been particularly useful for accurately identifying CL emission exclusively from AGNs (e.g., Smith et al. 2009)." -- https://arxiv.org/pdf/2301.13322.pdf
+
+Optical coronal lines-- https://arxiv.org/pdf/2301.13322.pdf, https://arxiv.org/pdf/2211.11882.pdf
+
+
+Papers to return to: https://arxiv.org/pdf/2103.08736.pdf, https://arxiv.org/pdf/1109.0984.pdf, https://arxiv.org/pdf/2211.11882.pdf and https://arxiv.org/pdf/2301.13322.pdf
+
+
+3 sigma detections correspond to the fits such that the signal to noise ratio associated with the standard deviation is >=3 and the ratio of flux (from the flux spectrum) to the error (from the error spectrum) is also >=5; while 5 sigma detections correspond to the fits where the SNR associated with the standard deviation is >= 5 and flux/error >= 5. However, for coronal emission line detections, at least, only once is it true that the velocity dispersion's goodness of fit is >=3, but <= 5 (in rest of them, whenever the SNR of the fit is >=3, it's also >=5).
+
+(Some galaxies are mentioned for both 5sigma and 3sigma detections since if a line is detected with an SNR>=5, it automatically passes the criteria for 3sigma detection.)
+[S VIII]
+3 sigma detections: H11, S05, spog121948
+5 sigma detections: None
+
+[Fe XIII]
+3 sigma detections: spog17423, spog33337
+5 sigma detections: None
+
+[S IX]
+3 sigma detections: None
+5 sigma detections: None
+
+[Si X]
+3 sigma detections: S04
+5 sigma detections: S04
+
+[S XI]
+3 sigma detections: S05 (but some parts of the spectrum have the ringing noise)
+5 sigma detections: S05 (but some parts of the spectrum have the ringing noise)
+
+[Si VI]
+3 sigma detections: None
+5 sigma detections: None
+
+[Al IX]
+3 sigma detections: None
+5 sigma detections: None
+
+[Ca VIII]
+3 sigma detections: H03, S02
+5 sigma detections: S02
+
+
+
+
