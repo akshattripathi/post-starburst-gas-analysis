@@ -1,6 +1,6 @@
 # Spatial Distribution & Excitation Analysis of Warm Molecular Gas in Post-Starburst Galaxies
 
-An end-to-end Python signal-processing, spectral-fitting, and statistical analysis pipeline investigating how warm molecular hydrogen ($\text{H}_2$) is distributed and excited in post-starburst galaxies (PSBs and SPOGs) using near-infrared and optical spectroscopy.
+An end-to-end Python signal-processing, spectral-fitting, and statistical analysis pipeline investigating how warm molecular hydrogen ($\text{H}_2$) is distributed and excited in post-starburst galaxies (E+As, PCAs and SPOGs) using near-infrared and optical spectroscopy.
 
 > **Data Availability Note:** To respect proprietary telescope and collaboration data-sharing policies, raw `.fits` spectral frames and unpublished emission-line flux `.csv` tables have been omitted from this public repository. All reduction notes, analysis scripts, and final publication-grade visualizations are included for reproducibility.
 
@@ -16,17 +16,17 @@ An end-to-end Python signal-processing, spectral-fitting, and statistical analys
 | Optical Emission-Line Classification (BPT) | Near-IR $\text{H}_2$ Excitation Diagnostics |
 | :---: | :---: |
 | ![BPT Diagram](results/BPT.png) | ![H2 Diagnostic](results/H2_diag.png) |
-| *Separating star-forming, composite, and AGN/shock-dominated ionization regimes.* | *Distinguishing thermal shock excitation from UV fluorescence using ro-vibrational $\text{H}_2$ line ratios.* |
+| *Separating star-forming, composite, and AGN/shock-dominated ionization regimes.* | *Distinguishing thermal shock excitation from UV fluorescence using ro-vibrational H2 line ratios.* |
 
 ### 3. Statistical Distribution Testing (KS Analysis)
 ![Kolmogorov-Smirnov Plot](results/KS_Plot.png)
-*Two-sample Kolmogorov–Smirnov (KS) hypothesis testing comparing physical and kinematic distributions across post-starburst sub-populations.*
+*Two-sample Kolmogorov–Smirnov (KS) hypothesis testing the star-formation efficiency across post-starburst sub-populations.*
 
 ---
 
 ## Analytical Pipeline & Key Methods
 
-* **2D Spectrograph Spatial Extraction (`2D_data/`):** Custom row-by-row spatial profile extraction and continuum subtraction from 2D near-infrared spectra (Magellan/FIRE & Gemini/NIFS), isolating faint emission features from noisy detector backgrounds.
+* **2D Spectrograph Spatial Extraction (`2D_data/`):** Custom row-by-row spatial profile extraction and continuum subtraction from 2D near-infrared spectra (Magellan/FIRE), isolating faint emission features from spectral backgrounds.
 * **Automated Spectral Line Fitting (`code/gaussian_fit_tests/`, `code/calc_H2.py`):** Multi-component Gaussian profile fitting, signal-to-noise thresholding (`count_detections.py`), and dust extinction corrections (`code/dust_atten/`).
 * **Physical Regime Classification (`code/make_bpt.py`, `code/test_shocks.py`, `code/vib_rot.py`):**
   * Optical BPT emission-line ratio diagnostics (`line_check_BPT.py`).
