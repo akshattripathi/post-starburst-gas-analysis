@@ -2,4 +2,8 @@ numpy
 scipy
 pandas
 matplotlib
+seaborn
 astropy
+specutils
+pyneb
+dust_extinction
