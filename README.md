@@ -33,7 +33,7 @@ An end-to-end Python signal-processing, spectral-fitting, and statistical analys
   * Ro-vibrational $\text{H}_2$ temperature and excitation modeling (`h2_diagnostics/`, `shock_models/`).
   * Aperture-effect corrections and warm-vs.-cold gas timescale comparisons (`aperture_effects/`, `warm_h2_CO_time.py`).
 * **KS Diagram (`code/KS_analysis/`):** Star-formation efficiency comparison across galaxy evolutionary stages.
-
+* **Pipeline Automation (`reduction/run_pypeit_pipeline.py`):** Automated 7-stage Magellan FIRE spectroscopic ETL pipeline (`PypeIt`) handling observation logging, 2D reduction, sensitivity function fitting, flux calibration, 1D coaddition, and telluric correction.
 ---
 
 ## Repository Structure
@@ -50,3 +50,4 @@ post-starburst-gas-analysis/
 │   ├── shock_models/       # Shock vs. photoionization model comparisons
 │   └── ...
 └── results/                # Publication figures, diagnostic plots, and spatial profile animations
+
